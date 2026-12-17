@@ -54,4 +54,4 @@ Run `dotnet test tests/Ticketing.Tests/Ticketing.Tests.csproj`. The tests cover 
 
 SQLite and a single API keep local setup small. The sample intentionally uses local demo keys instead of implementing a full identity provider; it is not suitable for public deployment. A production version should use OIDC, real identities, explicit unit-based permissions, proper EF migrations, backups, monitoring, rate limits and integration tests. `EnsureCreated` is only for this local example. The CI workflow runs the domain tests.
 
-> AI-assisted learning project. Source and validation notes are being added; not an independently verified production deployment.
+> AI-assisted learning project. See VALIDATION.md for verification limits; not a production deployment.

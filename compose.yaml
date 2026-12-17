@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    ports:
+      - '127.0.0.1:8080:8080'
+    environment:
+      ConnectionStrings__Tickets: Data Source=/data/tickets.db
+      DemoKeys__customer-a: ${CUSTOMER_A_KEY:?Set CUSTOMER_A_KEY in .env}
+      DemoKeys__customer-b: ${CUSTOMER_B_KEY:?Set CUSTOMER_B_KEY in .env}
+      DemoKeys__agent: ${AGENT_KEY:?Set AGENT_KEY in .env}
+      DemoKeys__admin: ${ADMIN_KEY:?Set ADMIN_KEY in .env}
+    volumes:
+      - tickets:/data
+volumes:
+  tickets:
